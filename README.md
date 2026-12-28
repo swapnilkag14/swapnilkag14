@@ -1,6 +1,6 @@
 <a href="https://remindsa.exploreday.in/"><img src="./remindsa.svg" width="100%" alt="reminDSA. A question you solved today comes back after 2, 5, 10, 25, 60 and 120 days." /></a>
 
-## I'm Swapnil, founder of reminDSA
+## I'm Swapnil, and I'm building reminDSA
 
 It brings back the DSA questions you solved, just before you forget them. Solve on LeetCode, say how it went, and it picks the day to solve it again.
 
